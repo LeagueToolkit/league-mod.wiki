@@ -44,17 +44,17 @@ Converts standard image formats and raw DDS files into the custom `.tex` format 
 ```
 
 #### 2. Ritobin Transformer (`ritobin`)
-Automatically converts Python-based property definitions (`.py`) into the binary `.bin` format required by the game engine.
+Automatically converts .py (**Ritobin**) into the binary `.bin` format required by the game engine.
 
 - **Name**: `ritobin`
-- **Input Formats**: `.py`
+- **Input Formats**: `.py`, `.ritobin`
 - **Output Format**: `.bin`
 
 **Example Configuration:**
 ```json
 {
   "name": "ritobin",
-  "patterns": ["data/**/*.py"]
+  "patterns": ["**/*.py", "**/*.ritobin"]
 }
 ```
 Using this transformer allows you to keep your source code (Python files) in the mod project, making it easier to read and edit, while ensuring the game receives the compiled binary files it expects.
